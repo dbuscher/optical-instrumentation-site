@@ -19,8 +19,8 @@ export const SITE = {
 
   // Hero Section (Home Page) - Main content does not need to be translated for 8 languages by default
   hero: {
-    title: 'Advancing Computer Vision & Deep Learning Research.',
-    subtitle: 'We are the Scholar-Lite Lab.',
+    title: 'Advancing Optical Instrumentation',
+    subtitle: 'Cavendish Astrophysics Optical Instrumentation.',
     action: 'View Publications', // Optional call to action text
     image: heroImage, // Hero image path
   },
